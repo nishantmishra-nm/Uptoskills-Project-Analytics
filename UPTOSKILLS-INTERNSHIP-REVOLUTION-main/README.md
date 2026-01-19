@@ -1,5 +1,6 @@
 # UPTOSKILLS-INTERNSHIP-REVOLUTION
-🧹 SQL Data Cleaning – UptoSkills Internship Project
+
+UptoSkills Internship Project
 This repository showcases the data cleaning and preparation process using MySQL, as part of a larger real-world internship project under UptoSkills — an initiative focused on empowering students through hands-on experience with live data.
 
 📌 Project Overview:
@@ -29,7 +30,3 @@ Power BI – For dashboard creation after data cleaning
 Cleaned and integrated datasets used in building dashboards showing intern joining trends, domain interest by region, and outreach impact.
 
 Enabled insightful diagnostics and strategic recommendations for enhancing engagement and outreach efforts.
-
-🚀 About the Internship:
-Conducted under Team Avishek Das, this internship at UptoSkills aimed at bridging the gap between academics and industry requirements by empowering learners with real data challenges and problem-solving tasks.
-
